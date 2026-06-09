@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom brand colors for halı yıkama site template - High-Density Theme */
+  --color-lavender-50: #faf9ff;
+  --color-lavender-100: #f1f0ff;
+  --color-lavender-200: #e4e1fc;
+  --color-lavender-500: #916bbf;
+  --color-lavender-600: #7e57c2;
+  --color-lavender-700: #6a40aa;
+  --color-lavender-800: #582a94;
+  --color-lavender-900: #46167c;
+  --color-lavender-950: #26064d;
+
+  --color-clean-50: #f0fdf4;
+  --color-clean-100: #dcfce7;
+  --color-clean-500: #16a34a;
+  --color-clean-600: #15803d;
+  --color-clean-700: #166534;
+}
+
+/* Custom scroll behavior and interactive elements */
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #d5cbeb;
+  color: #3b0764;
+}
